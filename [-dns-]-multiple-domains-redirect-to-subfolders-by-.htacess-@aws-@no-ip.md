@@ -18,7 +18,6 @@ dns1 -> /var/www/html/dns2/
 
 RewriteEngine On
 
-#ADD TRAILING SLASH TO DIRECTORY IF NONE EXISTS
 RewriteRule ^([^\.]+[^/])$ http://%{HTTP_HOST}/$1/ [L]
 
 RewriteCond %{HTTP_HOST} ^(www.)?dns1.bounceme.net$ [NC]
